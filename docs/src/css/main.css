@@ -585,6 +585,10 @@ body.light .site-header {
     font-weight: 700;
 }
 
+.project-list-featured {
+    grid-template-columns: repeat(2, 1fr);
+}
+
 .project-cover {
     display: block;
     width: 100%;
