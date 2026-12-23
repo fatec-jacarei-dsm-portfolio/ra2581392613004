@@ -46,7 +46,7 @@
             'projects.title':
                 'O que já construí.',
             'projects.description':
-                'Projetos integradores da FATEC, estudos pessoais e, em breve, experiências profissionais.',
+                'Projetos integradores da FATEC, sites para negócios locais e estudos pessoais.',
 
             'projects.academic.title':
                 'Projetos Acadêmicos',
@@ -56,7 +56,21 @@
             'projects.professional.title':
                 'Projetos Profissionais',
             'projects.professional.description':
-                'Experiências profissionais que poderão ser incorporadas ao longo da trajetória.',
+                'Sites desenvolvidos para negócios locais.',
+            'projects.tag.live':
+                'Site no ar',
+            'projects.tag.preview':
+                'Prévia',
+            'projects.doceria.text':
+                'Site para uma confeitaria artesanal de São José dos Campos. O copo de sobremesa se enche camada por camada conforme a página rola, e cada doce do cardápio abre o pedido pronto no WhatsApp.',
+            'projects.orcacar.text':
+                'Site para uma oficina mecânica, com um carro em 3D que muda conforme a página rola, vitrine de peças com pedido de orçamento, agendamento confirmado pelo WhatsApp e modo escuro.',
+            'projects.link.site':
+                'Ver site ↗',
+            'projects.link.preview':
+                'Ver prévia ↗',
+            'projects.link.repo':
+                'Repositório ↗',
 
             'projects.personal.title':
                 'Projetos Pessoais',
@@ -122,7 +136,7 @@
             'projects.title':
                 'What I have built.',
             'projects.description':
-                'FATEC integrative projects, personal studies, and, soon, professional experience.',
+                'FATEC integrative projects, websites for local businesses, and personal studies.',
 
             'projects.academic.title':
                 'Academic Projects',
@@ -132,7 +146,21 @@
             'projects.professional.title':
                 'Professional Projects',
             'projects.professional.description':
-                'Professional experiences that can be added throughout my career journey.',
+                'Websites developed for local businesses.',
+            'projects.tag.live':
+                'Live site',
+            'projects.tag.preview':
+                'Preview',
+            'projects.doceria.text':
+                'Website for an artisan confectionery in São José dos Campos, Brazil. A dessert cup fills up layer by layer as the page scrolls, and each menu item opens a ready-made WhatsApp order.',
+            'projects.orcacar.text':
+                'Website for an auto repair shop, with a 3D car that changes as the page scrolls, a parts showcase with quote requests, appointments confirmed through WhatsApp and dark mode.',
+            'projects.link.site':
+                'View site ↗',
+            'projects.link.preview':
+                'View preview ↗',
+            'projects.link.repo':
+                'Repository ↗',
 
             'projects.personal.title':
                 'Personal Projects',
