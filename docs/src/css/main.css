@@ -739,7 +739,7 @@ body.light .github-tech-icon {
 
 .certificate-list {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 14px;
 }
 
@@ -898,6 +898,10 @@ body.light .github-tech-icon {
 ========================= */
 
 @media (max-width: 1080px) {
+    .certificate-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .technology-grid {
         grid-template-columns: repeat(3, 1fr);
     }
