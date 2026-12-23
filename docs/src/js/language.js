@@ -32,7 +32,7 @@
 
             'about.learn.title': 'Aprender',
             'about.learn.text':
-                'Complemento a faculdade com cursos e certificações em Git, IT Essentials e Metodologias Ágeis, e aplico o que aprendo em projetos práticos.',
+                'Complemento a faculdade com cursos e certificações em Desenvolvimento Front-End, Git, IT Essentials e Metodologias Ágeis, e aplico o que aprendo em projetos práticos.',
 
             'about.build.title': 'Construir',
             'about.build.text':
@@ -122,7 +122,7 @@
 
             'about.learn.title': 'Learn',
             'about.learn.text':
-                'I complement college with courses and certifications in Git, IT Essentials, and Agile Methodologies, and apply what I learn in hands-on projects.',
+                'I complement college with courses and certifications in Front-End Development, Git, IT Essentials, and Agile Methodologies, and apply what I learn in hands-on projects.',
 
             'about.build.title': 'Build',
             'about.build.text':
