@@ -49,14 +49,16 @@
                 'Projetos integradores da FATEC, sites para negócios locais e estudos pessoais.',
 
             'projects.academic.title':
-                'Projetos Acadêmicos',
+                'Outros Projetos Acadêmicos',
             'projects.academic.description':
                 'Projetos desenvolvidos durante a formação na FATEC.',
 
-            'projects.professional.title':
-                'Projetos Profissionais',
-            'projects.professional.description':
-                'Sites desenvolvidos para negócios locais.',
+            'projects.featured.title':
+                'Projetos em Destaque',
+            'projects.featured.description':
+                'Sites para negócios locais e projetos integradores da FATEC.',
+            'projects.fractals.text':
+                'Aplicação web em Python que gera imagens dos conjuntos de Mandelbrot e Julia a partir de parâmetros escolhidos pelo usuário. Projeto da disciplina Matemática para Computação.',
             'projects.tag.live':
                 'Site no ar',
             'projects.tag.preview':
@@ -139,14 +141,16 @@
                 'FATEC integrative projects, websites for local businesses, and personal studies.',
 
             'projects.academic.title':
-                'Academic Projects',
+                'Other Academic Projects',
             'projects.academic.description':
                 'Projects developed during my studies at FATEC.',
 
-            'projects.professional.title':
-                'Professional Projects',
-            'projects.professional.description':
-                'Websites developed for local businesses.',
+            'projects.featured.title':
+                'Featured Projects',
+            'projects.featured.description':
+                'Websites for local businesses and FATEC integrative projects.',
+            'projects.fractals.text':
+                'Python web application that generates images of the Mandelbrot and Julia sets from parameters chosen by the user. Project for the Mathematics for Computing course.',
             'projects.tag.live':
                 'Live site',
             'projects.tag.preview':
