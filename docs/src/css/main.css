@@ -585,6 +585,21 @@ body.light .site-header {
     font-weight: 700;
 }
 
+.project-cover {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+}
+
 .project-placeholder {
     min-height: 220px;
     display: flex;
